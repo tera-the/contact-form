@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+    --main-color: #0A0D17;
+    --light-purple: #763AF5;
+    --pink-purple: #A604F2;
+    --pure-white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-image: url(Contact\ Form.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.get-touch, .touch-description {
+    text-align: center;
+}
+
+.get-touch {
+    margin-top: 37px;
+    margin-bottom: 7px;
+    font-size: 81px;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.get-touch span {
+    background: linear-gradient(to right, #fff 0%, var(--light-purple) 48%, var(--pink-purple) 99%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.touch-description {
+    opacity: .7;
+    color: #fff;
+    font-size: 1.3rem;
+    letter-spacing: 0.3px;
+    margin-bottom: 37px;
+}
+
+.container {
+    border: 2px solid rgba(255, 255, 255, 0.01);
+    -webkit-backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.026);
+    backdrop-filter: blur(20px);
+    padding: 10px 20px 0;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 20px;
+    z-index: 10;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.form-container {
+    padding: 30px;
+}
+
+.form-container h2 {
+    color: var(--pure-white);
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.form-container p {
+    color: var(--pure-white);
+    letter-spacing: -1%;
+    opacity: .7;
+    font-size: 13px;
+    font-weight: 400;
+    margin-bottom: 41px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: left;
+    align-items: start;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    outline: none;
+    border: none;
+    background: transparent;
+    color: var(--pure-white);
+    font-size: 15px;
+    font-weight: 300;
+    flex: 1;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 300;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover {
+    -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+    box-shadow: 0 0 0px 1000px transparent inset !important;
+    -webkit-text-fill-color: var(--pure-white) !important;
+    caret-color: var(--pure-white); /* цвет курсора */
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+
+
+.input-field {
+    border: 2px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 17px 16px;
+    gap: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--pure-white);
+    transition: all 0.3s ease;
+}
+
+.message-field {
+    border: 2px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    padding: 14px 16px;
+    gap: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--pure-white);
+    transition: all 0.3s ease;
+}
+
+.input-field:hover,
+.message-field:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.input-field:focus-within,
+.message-field:focus-within {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--light-purple);
+    box-shadow: 0 0 12px rgba(118, 58, 245, 0.4);
+}
+
+.input-field i,
+.message-field i {
+    font-size: 16px;
+    opacity: 0.8;
+    color: var(--light-purple);
+}
+
+.message-field i {
+    margin-top: 2px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: none;
+    line-height: -1px;
+}
+
+.submit-btn {
+    padding: 15px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    color: var(--pure-white);
+    gap: 8px;
+    background: linear-gradient(to right, var(--light-purple), var(--pink-purple));
+    transition: .3s ease;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: .8;
+}
+
+.submit-btn i {
+    font-size: 13px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--pure-white);
+    font-size: 15px;
+    opacity: 0.8;
+    margin-bottom: 12px;
+}
+
+.info-item:last-child {
+    margin-bottom: 0;
+}
+
+.info-item i {
+    font-size: 18px;
+    color: var(--light-purple);
+}
